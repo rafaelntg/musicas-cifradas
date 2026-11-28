@@ -9,7 +9,7 @@ Será realizado em Pouso Alegre-MG, na quadra do Colégio São José, no dia 29 
 - [Templo Vivo - Diego Fernandes](#templo-vivo---diego-fernandes).
 - [Jesus - Colo de Deus](#jesus---colo-de-deus).
 - [Profetiza Filho de Maria - Colo de Deus](#profetiza-filho-de-maria---colo-de-deus).
-- [O Senhor É Rei - Gerados pela Imaculada](#o-senhor-é-rei---gerados-pela-imaculada).
+- [O Senhor É Rei - Católicas](#o-senhor-é-rei---católicas).
 - [Dança de Avivamento - Diego Fernandes](#dança-de-avivamento---diego-fernandes).
 - [Jardim - Fraternidade São João Paulo II - Tom E](#jardim---fraternidade-são-joão-paulo-ii---tom-e).
 - [Jardim - Fraternidade São João Paulo II - Tom D](#jardim---fraternidade-são-joão-paulo-ii---tom-d).
@@ -87,16 +87,16 @@ LET ME KNOW YOU (4x)
 
 A                 B
 EU QUERO A GLÓRIA, EU QUERO A GLÓRIA
-C#
+C#m
 QUANDO EU TE VER SÓ VOU QUERER A TUA GLÓRIA
 
-( A B C# )
-( A B C# )
+( A B C#m )
+( A B C#m )
 
 [REFRÃO]
 
-( A B C# )
-( A B C# )
+( A B C#m )
+( A B C#m )
 ```
 [Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/comunidade-catolica-colo-de-deus/let-me-know-you/) | [YouTube](https://www.youtube.com/watch?v=AzJTsFPm8Fk)
 
@@ -108,39 +108,39 @@ QUANDO EU TE VER SÓ VOU QUERER A TUA GLÓRIA
 
 [PRIMEIRA PARTE]
 
-D                         A
+D                        A
 SEJA BEM-VINDO, ESPÍRITO SANTO!
-         Bm           G
+          Bm          G
 O MEU CORAÇÃO É O TEU LAR
-           D              A
+         D               A
 SEJA BEM-VINDO, ESPÍRITO SANTO!
-         Bm
+        Bm
 A MINHA CASA É TAMBÉM TUA CASA
-           G
+          G
 A MINHA FAMÍLIA É O TEU LUGAR!
-         A         G
-AH! AH! AH!... AH! AH! AH!
-Em      A    D
+            A                   G
+AH! AH! AH! AH!... AH! AH! AH! AH! AH!
+Em     A     D
 VEM EM MIM MORAR!
-         A         G
-AH! AH! AH!... AH! AH! AH!
-Em      A    D/F#  G  A  G/B  A/C#  D
+            A                   G
+AH! AH! AH! AH!... AH! AH! AH! AH! AH!
+Em     A     D
 VEM EM MIM MORAR!
 
 [REFRÃO]
 
-D              A
+      D          A
 QUERO SER TEMPLO VIVO
-    Bm       G
+  Bm         G
 E TE LEVAR COMIGO
-       D          A          G
+      D          A            G
 QUERO SER TEMPLO VIVO DO TEU AMOR
 
-A      D              A
+A     D          A
 QUERO SER TEMPLO VIVO
-    Bm       G
+  Bm         G
 E TE LEVAR COMIGO
-   D             A          G
+      D          A            G
 QUERO SER TEMPLO VIVO DO TEU AMOR
 
 ( Bm  D  G  Em ) (2X)
@@ -166,13 +166,13 @@ OH OH  OH   OH  OOO___H  OHHHHHH
 
 [PRIMEIRA PARTE]
 
-F#m7                 D9
+F#m7               D9
 SE PRA ENTRAR EM TUA PRESENÇA
-     A9
+      A9                      E A9 E
 EU PRECISO DE UM CORAÇÃO PURO
 F#m7                D9
 DÁ-ME A GRAÇA DE ESTAR BEM LAVADO
-       A9
+       A9               E A9 E
 EM TEU SANGUE PURIFICAR
 
 [PRÉ-REFRÃO]
@@ -182,14 +182,7 @@ SEM TUA GRAÇA EU NÃO POSSO
 F#m7
 SEM TEU PODER NÃO ME SUSTENTO
 A9                    E9
-CARREGO UM DESEJO FURIOSO DE TE VER
-
-D9
-SEM TUA GRAÇA EU NÃO POSSO
-F#m7
-SEM TEU PODER NÃO ME SUSTENTO
-A9                    E9
-CARREGO UM DESEJO FURIOSO DE TE VER
+CARREGO UM DESEJO FURIOSO DE TE VER (2X)
 
 [PONTE]
 
@@ -260,11 +253,11 @@ VOU PRO CÉU COM ELA
 
 [FINAL] F  Dm  Am  C
 ```
-[Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/comunidade-catolica-colo-de-deus/profetiza-filho-de-maria/) | [YouTube](https://www.youtube.com/watch?v=kTvM0UvxFAA&list=RDkTvM0UvxFAA)
+[Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/comunidade-catolica-colo-de-deus/profetiza-filho-de-maria/) | [YouTube](https://www.youtube.com/watch?v=7ovlMUKI-v0)
 
 <div style="page-break-before:always"></div>
 
-## O Senhor É Rei - Gerados pela Imaculada
+## O Senhor É Rei - Católicas
 ```
 Em              Em  D  G                           D
   O SENHOR É REI,        O SENHOR É MEU PASTOR E REI (2X)
