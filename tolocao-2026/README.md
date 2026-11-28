@@ -491,7 +491,88 @@ CADA DIA MAIS, CADA DIA MAIS
 
 ## Perfume - Fraternidade São João Paulo II
 ```
-[CIFRA PENDENTE]
+[CAPOTRASTE NA 1ª CASA]
+
+[PRIMEIRA PARTE]
+
+                  C             F7M
+TEU PERFUME ME ATRAI! VOU ME APROXIMAR!
+               Am7                         G
+NÃO SEI MAIS VIVER DISTANTE DE ONDE EU NASCI PRA ESTAR
+               C                      F7M
+SEI QUE EXISTE UM LUGAR ONDE EU QUERO HABITAR
+           Am7
+ONDE MINHA VIDA É DERRAMADA
+ G                   Dm   D9  G
+COMO SACRIFÍCIO NO ALTA_______AR!
+
+[SEGUNDA PARTE]
+
+             C9                F7M
+O PERFUME QUE EU... HOJE TRAGO A TI
+                 Am7                        G
+É DE UM VASO QUEBRADO E DERRAMADO AOS TEUS PÉS
+            Am7         G/B      C
+MAS DE TANTO FICAR... DIANTE DE TI
+               Am7
+EU PERCO MEU CHEIRO E EXALO
+G                Dm      G
+O TEU PERFUME EM MI --- IM!
+
+[REFRÃO]
+
+              F7M
+E AO ME APROXIMAR DE TI
+   G                 Am7      C
+RECEBO O PERFUME DO AMADO MEU!
+                  F7M
+E SOBRE OS TEUS ALTARES
+G                           Am7  C
+OFERTO O MEU CORAÇÃO QUE É TEU!
+              F7M
+E AO ME APROXIMAR DE TI
+   G                 Am7      C
+RECEBO O PERFUME DO AMADO MEU!
+                  F7M
+E SOBRE OS TEUS ALTARES
+G                           F7M   G
+OFERTO O MEU CORAÇÃO QUE É TEU!
+
+[INTERLÚDIO] Am7  C9  F7M  G
+
+[PÓS REFRÃO]
+
+F7M
+ TEU PERFUME EU EXALO
+G
+ TODA VEZ QUE EU ME DERRAMO, E EU
+Am7         Em7
+TE CONHEÇO MAIS!
+F7M
+ E QUANTO MAIS EU ME DERRAMO
+G
+ MAIS PERCEBO QUE TE AMO!
+        Am7         Em7
+MAIS AUMENTA O MEU AMOR!
+
+[REFRÃO]
+
+              F7M
+E AO ME APROXIMAR DE TI
+   G                 Am7      C
+RECEBO O PERFUME DO AMADO MEU
+                  F7M
+E SOBRE OS TEUS ALTARES
+G                           Am7  C
+OFERTO O MEU CORAÇÃO QUE É TEU!
+              F7M
+E AO ME APROXIMAR DE TI
+   G                 Am7      C
+RECEBO O PERFUME DO AMADO MEU!
+                  F7M
+E SOBRE OS TEUS ALTARES
+G                           F7M  G  C
+OFERTO O MEU CORAÇÃO QUE É TEU!
 ```
 [Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/fraternidade-sao-joao-paulo-ii/perfume/) | [YouTube](https://www.youtube.com/watch?v=bPNr8Wr3qkk)
 
@@ -651,7 +732,66 @@ PODE MORAR, SEREI TUA CASA
 
 ## Me Leva - Colo de Deus
 ```
-[CIFRA PENDENTE]
+[INTRO] G
+
+G                    C9
+LANÇA FOGO EM MIM, ESPIRITO DE DEUS
+Em          G               C9
+FOGO ABRASADOR, POIS SEDENTO ESTOU
+G                      C9
+VENHA E NÃO DEMORES , VENHA ME BUSCAR
+Em            G                       C9
+POIS SEDENTO ESTOU , DO TEU FOGO ABRASADOR
+
+                       Am         C
+E ESSE FOGO NÃO SE APAGARÁ JAMAIS
+                        G
+E ESSE FOGO NÃO SE APAGARÁ
+                       Am         C
+E ESSE FOGO NÃO SE APAGARÁ JAMAIS
+                        G
+E ESSE FOGO NÃO SE APAGARÁ
+
+G                   C9
+LANÇA FOGO EM MIM, ESPIRITO DE DEUS
+Em7          G                 C9
+FOGO ABRASADOR, POIS SEDENTO ESTOU
+G                      C9
+VENHA E NÃO DEMORES , VENHA ME BUSCAR
+Em7             G                       C9
+POIS SEDENTO ESTOU , DO TEU FOGO ABRASADOR
+
+                       Am         C
+E ESSE FOGO NÃO SE APAGARÁ JAMAIS
+                        G
+E ESSE FOGO NÃO SE APAGARÁ
+                       Am         C
+E ESSE FOGO NÃO SE APAGARÁ JAMAIS
+                        G
+E ESSE FOGO NÃO SE APAGARÁ
+
+G                C9                   Em
+ME LEVA A ESSE LUGAR, ME LEVA A ESSE LUGAR
+                     D                        Bm
+ONDE O FOGO NÃO SE APAGA, ONDE O FOGO NÃO SE APAGA
+                    C9                        G
+ONDE O FOGO NÃO SE APAGA, E NÃO SE APAGARÁ JAMAIS
+
+G                       Am
+ESSE FOGO QUE ME CONSUMIU
+                            Em
+ESSA CHAMA QUE NÃO SE APAGOU
+                            C9
+COMO OFERTA ENTREGUE NO ALTAR
+                         G
+DEVORADA PELO FOGO ABRASADOR
+
+G                 C9
+ME LEVA A ESSE LUGAR, ME LEVA A ESSE LUGAR
+ Em                  D                        Bm
+ONDE O FOGO NÃO SE APAGA, ONDE O FOGO NÃO SE APAGA
+                    C9                        G
+ONDE O FOGO NÃO SE APAGA, E NÃO SE APAGARÁ JAMAIS
 ```
 [Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/comunidade-catolica-colo-de-deus/me-leva/) | [YouTube](https://www.youtube.com/watch?v=YCn-1aO6fVc)
 
@@ -659,7 +799,165 @@ PODE MORAR, SEREI TUA CASA
 
 ## 99 Ovelhas - Fraternidade São João Paulo II
 ```
-[CIFRA PENDENTE]
+[CAPOTRASTE NA 5ª CASA]
+
+[INTRO] Am  C  G11  F7M
+
+[PRIMEIRA PARTE]
+
+Am7
+    NÃO COMPREENDO COMO ME ACOLHES
+C
+  E NÃO ENTENDO COMO ME ESCOLHES
+      G11                 F7M
+SE O MEU AMOR AINDA É TÃO     PEQUENO
+
+Am7
+    NOVENTA E NOVE ESTÃO NO APRISCO
+C
+  E SÓ TEM UMA CORRENDO RISCO
+     G11                    F7M
+NÃO VALERIA A PENA SE ARRIS_____CAR
+
+Am7
+    NÃO COMPREENDO COMO ME ACOLHES
+C
+  E NÃO ENTENDO COMO ME ESCOLHES
+      G11                 F7M
+SE O MEU AMOR AINDA É TÃO     PEQUENO
+
+Am7
+    NOVENTA E NOVE ESTÃO NO APRISCO
+C
+  E SÓ TEM UMA CORRENDO RISCO
+     G11                    F7M
+NÃO VALERIA A PENA SE ARRIS_____CAR
+
+[PONTE]
+
+ G6
+MAS VOCÊ NÃO CALCULA A UM VALOR SUPREMO
+F7M/C
+      E PAGA O PREÇO
+
+PELO VALOR QUE EU TENHO
+       Dm       F7M/C
+QUE É BEM MAIOR
+                      Am7  G
+DO QUE EU POSSO ENXERGAR
+
+ G6
+MAS VOCÊ NÃO CALCULA A UM VALOR SUPREMO
+F7M/C
+      E PAGA O PREÇO
+
+PELO VALOR QUE EU TENHO
+       Dm       F7M/C
+QUE É BEM MAIOR
+                      Am7  G
+DO QUE EU POSSO ENXERGAR
+
+[REFRÃO]
+
+   C
+NOVENTA E NOVE OVELHAS
+
+VOCÊ VEIO ATRÁS DE MIM
+   F7M
+E LOGO EU QUE SEMPRE ACHEI
+
+QUE NÃO TINHA VALOR
+              Dm  F7M      G
+MAS VOCÊ ME AMOU,     ME AMOU
+
+   C
+E NADA DO QUE EU FAÇA
+
+VAI MUDAR O TEU AMOR
+   F7M
+ENXERGA EM MIM UM SANTO
+
+QUANDO EU VEJO UM PECADOR
+               Dm  F7M      G
+SÓ PORQUE ME AMOU,     ME AMOU
+
+[INTERLÚDIO] Am  C  G  F
+
+(COM CAPOTRASTE)
+
+[PONTE]
+
+ G6
+MAS VOCÊ NÃO CALCULA A UM VALOR SUPREMO
+F7M/C
+      E PAGA O PREÇO
+
+PELO VALOR QUE EU TENHO
+       Dm       F7M/C
+QUE É BEM MAIOR
+                      Am7  G
+DO QUE EU POSSO ENXERGAR
+
+ G6
+MAS VOCÊ NÃO CALCULA A UM VALOR SUPREMO
+F7M/C
+      E PAGA O PREÇO
+
+PELO VALOR QUE EU TENHO
+       Dm       F7M/C
+QUE É BEM MAIOR
+                      Am7  G
+DO QUE EU POSSO ENXERGAR
+
+[REFRÃO]
+
+   C
+NOVENTA E NOVE OVELHAS
+
+VOCÊ VEIO ATRÁS DE MIM
+   F7M
+E LOGO EU QUE SEMPRE ACHEI
+
+QUE NÃO TINHA VALOR
+              Dm  F7M      G
+MAS VOCÊ ME AMOU,     ME AMOU
+
+   C
+E NADA DO QUE EU FAÇA
+
+VAI MUDAR O TEU AMOR
+   F7M
+ENXERGA EM MIM UM SANTO
+
+QUANDO EU VEJO UM PECADOR
+               Dm  F7M      G
+SÓ PORQUE ME AMOU,     ME AMOU
+
+[REFRÃO FINAL]
+
+   C
+NOVENTA E NOVE OVELHAS
+
+VOCÊ VEIO ATRÁS DE MIM
+   F7M
+E LOGO EU QUE SEMPRE ACHEI
+
+QUE NÃO TINHA VALOR
+              Dm  F7M      G
+MAS VOCÊ ME AMOU,     ME AMOU
+
+   C
+E NADA DO QUE EU FAÇA
+
+VAI MUDAR O TEU AMOR
+   F7M
+ENXERGA EM MIM UM SANTO
+
+QUANDO EU VEJO UM PECADOR
+               Dm  F7M      G
+SÓ PORQUE ME AMOU,     ME AMOU
+
+[FINAL] C  G  F7M  G6
 ```
 [Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/fraternidade-sao-joao-paulo-ii/99-ovelhas/) | [YouTube](https://www.youtube.com/watch?v=WvvrqWtDSPU)
 
@@ -667,6 +965,218 @@ PODE MORAR, SEREI TUA CASA
 
 ## Odres Novos - Gerados pela Imaculada
 ```
-[CIFRA PENDENTE]
+[CAPOTRASTE NA 5ª CASA]
+
+[INTRO] D  E  F#m7(11)  E/G#  E
+
+[PRIMEIRA PARTE]
+
+        D2                      E
+TANTAS VEZES JÁ PENSEI EM DESISTIR
+    F#m7(11)                    E4  E
+DEIXAR TODOS OS PLANOS, NÃO SEGUIR
+        D2
+A INCERTEZA E A DÚVIDA
+   E
+TOMOU MEU CORAÇÃO
+      F#m7(11)                     E
+SERÁ MESMO QUE ESSA É A MINHA VOCAÇÃO?
+
+[PRÉ-REFRÃO]
+
+          D2
+MAS VOCÊ VEIO ME LEMBRAR
+       E
+DOS MOMENTOS, ME LEMBRAR
+        F#m7(11)
+DOS SEGREDOS, ME LEMBRAR
+        E/G#
+DAS PROMESSAS, ME LEMBRAR
+
+            D2
+E QUE PODE TUDO TRANSFORMAR
+         E
+A MINHA VIDA TRANSFORMAR
+             F#m7(11)
+OS MEUS PROBLEMAS
+                        E
+TRANSFORMAR EM TESTEMUNHO
+
+         D2
+A MINHA VIDA EU TE ENTREGUEI
+         E
+MEU CORAÇÃO TE ENTREGUEI
+            F#m7
+A MINHA HISTÓRIA EU TE ENTREGUEI
+        E
+É TUDO TEU
+
+(VAI, VAI)
+
+[REFRÃO]
+
+            D2
+ENTÃO TRANSFORMA TUDO EM NOVO
+        E
+O ODRE VELHO EM ODRE NOVO
+            F#m7(11)
+DERRAMA EM MIM O VINHO DA ALEGRIA
+          E
+ONDE ERA MORTE AGORA É VIDA
+
+           F#m7
+E DISSE ENTÃO: NASCE DE NOVO
+         E
+CORAÇÃO VELHO, FIQUE NOVO
+        D
+REFAZ A OBRA NOVA EM MIM
+
+FAZ DO MEU NÃO UM EIS-ME AQUI
+
+            D2
+ENTÃO TRANSFORMA TUDO EM NOVO
+        E
+O ODRE VELHO EM ODRE NOVO
+            F#m7(11)
+DERRAMA EM MIM O VINHO DA ALEGRIA
+          E
+ONDE ERA MORTE AGORA É VIDA
+
+           F#m7
+E DISSE ENTÃO: NASCE DE NOVO
+         E
+CORAÇÃO VELHO, FIQUE NOVO
+        D
+REFAZ A OBRA NOVA EM MIM
+
+FAZ DO MEU NÃO UM EIS-ME AQUI
+
+[SEGUNDA PARTE]
+
+            F#m7
+E EU DESCOBRI QUE TUDO
+
+QUE EU QUERO É VOCÊ
+            E
+E EU DESCOBRI A ALEGRIA DE TE TER
+                D2
+E QUE PERDENDO TUDO
+
+O QUE EU GANHO É TUDO
+                E
+E SE NÃO TENHO NADA
+
+EU TENHO TUDO QUE É VOCÊ
+
+            F#m7
+E EU DESCOBRI QUE TUDO
+
+QUE EU QUERO É VOCÊ
+            E
+E EU DESCOBRI A ALEGRIA DE TE TER
+                D2
+E QUE PERDENDO TUDO
+
+O QUE EU GANHO É TUDO
+                E
+E SE NÃO TENHO NADA
+
+EU TENHO TUDO QUE É VOCÊ
+
+[REFRÃO]
+
+            D2
+ENTÃO TRANSFORMA TUDO EM NOVO
+        E
+O ODRE VELHO EM ODRE NOVO
+            F#m7(11)
+DERRAMA EM MIM O VINHO DA ALEGRIA
+          E
+ONDE ERA MORTE AGORA É VIDA
+
+           F#m7
+E DISSE ENTÃO: NASCE DE NOVO
+         E
+CORAÇÃO VELHO, FIQUE NOVO
+        D
+REFAZ A OBRA NOVA EM MIM
+
+FAZ DO MEU NÃO UM EIS-ME AQUI
+
+            D2
+ENTÃO TRANSFORMA TUDO EM NOVO
+        E
+O ODRE VELHO EM ODRE NOVO
+            F#m7(11)
+DERRAMA EM MIM O VINHO DA ALEGRIA
+          E
+ONDE ERA MORTE AGORA É VIDA
+
+           F#m7
+E DISSE ENTÃO: NASCE DE NOVO
+         E
+CORAÇÃO VELHO, FIQUE NOVO
+        D
+REFAZ A OBRA NOVA EM MIM
+
+FAZ DO MEU NÃO UM EIS-ME AQUI
+
+[TERCEIRA PARTE]
+
+        F#m7
+PODE TIRAR TUDO
+       A2
+POSSO PERDER TUDO (VAI, VAI)
+           Bm7
+SÓ NÃO ME TIRA A TUA PRESENÇA
+         D
+O MEU TESOURO É TUA PRESENÇA
+
+        F#m7
+PODE TIRAR TUDO
+       A2
+POSSO PERDER TUDO (VAI, VAI)
+           Bm7
+SÓ NÃO ME TIRA A TUA PRESENÇA
+         D
+O MEU TESOURO É TUA PRESENÇA
+
+[REFRÃO]
+
+            D2
+ENTÃO TRANSFORMA TUDO EM NOVO
+        E
+O ODRE VELHO EM ODRE NOVO
+            F#m7(11)
+DERRAMA EM MIM O VINHO DA ALEGRIA
+          E
+ONDE ERA MORTE AGORA É VIDA
+
+           F#m7
+E DISSE ENTÃO: NASCE DE NOVO
+         E
+CORAÇÃO VELHO, FIQUE NOVO
+        D
+REFAZ A OBRA NOVA EM MIM
+
+FAZ DO MEU NÃO UM EIS-ME AQUI
+
+            D2
+ENTÃO TRANSFORMA TUDO EM NOVO
+        E
+O ODRE VELHO EM ODRE NOVO
+            F#m7(11)
+DERRAMA EM MIM O VINHO DA ALEGRIA
+          E
+ONDE ERA MORTE AGORA É VIDA
+
+           F#m7
+E DISSE ENTÃO: NASCE DE NOVO
+         E
+CORAÇÃO VELHO, FIQUE NOVO
+        D
+REFAZ A OBRA NOVA EM MIM
+
+FAZ DO MEU NÃO UM EIS-ME AQUI
 ```
 [Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/comunidade-gerados-pela-imaculada/odres-novos/) | [YouTube](https://www.youtube.com/watch?v=YquwfjrI-FE)
