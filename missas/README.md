@@ -17,5 +17,5 @@
 - [Missa 2026-11-07 - 32º Domingo do Tempo Comum - Ano A](missa-2026-11-07-32o-domingo-do-tempo-comum-ano-a.md).
 
 ## TEMPO DA PÁSCOA
-- [Missa 2026-05-02 - 5º Domingo do Tempo da Páscoa - Ano A](missa-2006-05-02-5o-domingo-do-tempo-da-pascoa-ano-a.md).
+- [Missa 2026-05-02 - 5º Domingo do Tempo da Páscoa - Ano A](missa-2026-05-02-5o-domingo-do-tempo-da-pascoa-ano-a.md).
 - [Missa 2026-05-03 - 5º Domingo do Tempo da Páscoa - Ano A](missa-2026-05-03-5o-domingo-do-tempo-da-pascoa-ano-a.md).
