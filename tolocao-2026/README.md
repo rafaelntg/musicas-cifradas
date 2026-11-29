@@ -4,6 +4,7 @@ Será realizado em Pouso Alegre-MG, na quadra do Colégio São José, no dia 29 
 
 ## Repertório
 
+- [Cheiro de Rosas - Colo de Deus](#cheiro-de-rosas---colo-de-deus).
 - [Tenda de Davi - Gerados pela Imaculada](#tenda-de-davi---gerados-pela-imaculada).
 - [Let Me Know You - Colo de Deus](#let-me-know-you---colo-de-deus).
 - [Templo Vivo - Diego Fernandes](#templo-vivo---diego-fernandes).
@@ -22,6 +23,38 @@ Será realizado em Pouso Alegre-MG, na quadra do Colégio São José, no dia 29 
 ### Links úteis
 
 - [Playlist no Spotify](https://open.spotify.com/playlist/61ytTVx1XTvWhK1skaIxLW)
+
+<div style="page-break-before:always"></div>
+
+## Cheiro de Rosas - Colo de Deus
+```
+F#m       E          D9
+   ESTÁS AQUI, AGRACIADA
+F#m7        E          D9
+   POSSO SENTIR TEU PERFUME
+F#m7      E           D9
+   ESTÁS AQUI, MÃE DO MEU SENHOR
+F#m7         E        D9
+   VEM FICAR PERTO DE MIM
+
+          A        E
+CHEIRO DE ROSAS NESSE LUGAR
+  D9   E
+MARIA, AQUI ESTÁ
+      Bm        D         E
+E O ESPÍRITO DE DEUS DESCERÁ
+          A        E
+CHEIRO DE ROSAS NESSE LUGAR
+    D9      E
+A RAINHA PRESENTE ESTÁ
+     Bm         D  E  F#m
+PENTECOSTES ACONTE_CE_RÁ
+
+[INTERLÚDIO] F#m E D9 (2X)
+[REPETE TUDO]
+[REPETE O REFRÃO]
+```
+[Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/comunidade-catolica-colo-de-deus/cheiro-de-rosas/) | [YouTube](https://www.youtube.com/watch?v=_IWyXyAzqfA)
 
 <div style="page-break-before:always"></div>
 
