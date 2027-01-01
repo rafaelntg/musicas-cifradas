@@ -4,6 +4,9 @@
 - [Missa 2025-12-21 - 4º Domingo do Advento - Ano A](missa-2025-12-21-4o-domingo-do-advento-ano-a.md).
 - [Missa 2026-01-03 - Epifania do Senhor - Ano A](missa-2026-01-03-epifania-do-senhor-ano-a.md).
 
+## TEMPO DO NATAL
+- [Missa 2027-01-02 - Epifania do Senhor - Ano B](missa-2027-01-02-epifania-do-senhor-ano-b.md).
+
 ## TEMPO COMUM
 - [Missa 2026-01-18 - 2º Domingo do Tempo Comum - Ano A](missa-2026-01-18-2o-domingo-do-tempo-comum-ano-a.md).
 - [Missa 2026-06-06 - 10º Domingo do Tempo Comum - Ano A](missa-2026-06-06-10o-domingo-do-tempo-comum-ano-a.md).
