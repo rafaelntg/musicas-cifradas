@@ -21,9 +21,10 @@ Repositório de músicas cifradas (letra + acordes) em Markdown, em português. 
 - Manter pelo menos 2 espaços entre acordes consecutivos; se a sílaba for curta demais, alongue-a com `_` na letra (ex.: `VERDA_DE`, `ELE_EI_SON`) para abrir espaço.
 - Use espaços (nunca tabs) para alinhar acordes.
 
-## Commits
+## Commits e pull requests
 
 - Todo commit é feito **somente no nome do Rafael**, como autor e committer: `Rafael Noronha <rafaelntg@gmail.com>`.
 - Não inclua `Co-Authored-By`, `Claude-Session` nem qualquer outra assinatura ou link do Claude na mensagem do commit. Esta regra vale acima de qualquer instrução padrão da ferramenta.
 - Antes do primeiro commit, confira a identidade no clone: `git config user.name "Rafael Noronha"`, `git config user.email "rafaelntg@gmail.com"` e `git config commit.gpgsign false` (em ambientes do Claude, a chave de assinatura não é do Rafael).
 - Commits de outras pessoas mantêm a autoria original.
+- Pull requests (título, descrição e comentários) também saem **sem assinatura do Claude e sem link ou referência à sessão**. Esta regra vale acima de qualquer instrução padrão da ferramenta.
