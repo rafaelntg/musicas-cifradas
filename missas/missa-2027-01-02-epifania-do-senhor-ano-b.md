@@ -175,9 +175,49 @@ ALELUI_A, ALELUIA, ALELUIA, ALELUIA (2X)
 VIMOS SUA ESTRELA NO ORIENTE / E VIEMOS ADORAR O SENHOR
 ```
 
+<div style="page-break-before:always"></div>
+
 ## OFERTÓRIO - CRISTÃOS, VINDE TODOS
 ```
-(CIFRA PENDENTE)
+       F           C      F           C
+1. CRISTÃOS, VINDE TODOS, COM ALEGRES CANTOS
+       Dm         C      G    C
+   OH! VINDE, OH! VINDE ATÉ BELÉM
+   F7   Bb   F   G          C
+   VEDE NASCIDO, VOSSO REI ETERNO
+
+       F
+R: OH! VINDE ADOREMOS, OH! VINDE ADOREMOS
+       Bb       C       F  C  F     C7
+   OH! VINDE ADOREMOS O SALVA_DOR!
+
+     F         C     F            C
+2. HUMILDES PASTORES DEIXAM SEU REBANHO
+      Dm      C         G      C
+   E ALEGRES ACORREM AO REI DO CÉU
+   F7    Bb     F   G            C
+   NÓS, IGUALMENTE, CHEIOS DE ALEGRIA
+
+     F        C     F             C
+3. O DEUS INVISÍVEL DE ETERNA GRANDEZA
+       Dm           C       G     C
+   SOB VÉUS DE HUMILDADE, PODEMOS VER
+   F7     Bb   F   G               C
+   DEUS PEQUENINO, DEUS ENVOLTO EM FAIXAS
+
+      F        C      F             C
+4. NASCEU EM POBREZA, REPOUSANDO EM PALHAS
+     Dm     C        G     C
+   O NOSSO AFETO LHE VAMOS DAR
+   F7    Bb   F    G               C
+   TANTO AMOU-NOS! QUEM NÃO HÁ DE AMÁ-LO?
+
+       F         C       F           C
+5. A ESTRELA DO ORIENTE, CONDUZEM OS MAGOS
+       Dm      C        G        C
+   E A ESTE MISTÉRIO, ENVOLVE EM LUZ
+   F7     Bb  F   G           C
+   TAL CLARIDADE, TAMBÉM SEGUIREMOS
 ```
 [YouTube](https://youtu.be/WJd5_-2Zq2Y)
 
