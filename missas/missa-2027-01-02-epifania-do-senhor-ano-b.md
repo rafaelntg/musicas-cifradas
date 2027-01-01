@@ -1,10 +1,9 @@
 # Missa 2027-01-02 - Epifania do Senhor - Ano B
 
 ## ENTRADA - LEVANTA-TE, JERUSALÉM
-<!-- A CONFIRMAR: música usada na Epifania de 2026 -->
 ```
      D               F#m
-R. LEVANTA-TE, JERUSALÉM,
+R: LEVANTA-TE, JERUSALÉM,
    Bm            Em     A    E7/G#  A
    EIS QUE A TUA LUZ CHEGOU (CHE____GOU)
      Em           D       Em   A
@@ -61,21 +60,11 @@ R. LEVANTA-TE, JERUSALÉM,
    KYRIE ELE_EI_SON, ELEI_SON, ELE_EI_SON
 ```
 
-## ASPERSÃO (SE HOUVER) - BANHADOS EM CRISTO
+## ASPERSÃO (SE HOUVER) - MERGULHADOS EM CRISTO
 ```
-  C         F   C
-BANHADOS EM CRISTO,
-Am        G7       C
-SOMOS UMA NOVA CRIATURA
-
-   Am       Em    F       C
-AS COISAS ANTIGAS JÁ SE PASSARAM
-Am       G        C
-SOMOS NASCIDOS DE NOVO
-
-F  C     F  C     G     C
-ALELUIA, ALELUIA, ALELUIA! (BIS)
+(CIFRA PENDENTE)
 ```
+[YouTube](https://youtu.be/X6OdkU3o79A)
 
 <div style="page-break-before:always"></div>
 
@@ -121,7 +110,7 @@ NA GLÓRIA DE DEUS PAI AMÉM! (4X)
 ## SALMO 71(72)
 ```
         C              Dm              G7            C
-R. AS NAÇÕES DE TODA A TERRA HÃO DE ADORAR-VOS, Ó SENHOR
+R: AS NAÇÕES DE TODA A TERRA HÃO DE ADORAR-VOS, Ó SENHOR
 
           C                          G
 1. DAI AO REI VOSSOS PODERES, SENHOR DEUS
@@ -175,43 +164,11 @@ ALELUI_A, ALELUIA, ALELUIA, ALELUIA (2X)
 VIMOS SUA ESTRELA NO ORIENTE / E VIEMOS ADORAR O SENHOR
 ```
 
-## OFERTÓRIO - TUA BÊNÇÃO, SENHOR, NOS ILUMINE
-<!-- A CONFIRMAR: música usada na Epifania de 2026 -->
+## OFERTÓRIO - CRISTÃOS, VINDE TODOS
 ```
-       Bm         F#          G    F#    Bm      F#              G      F#
-R. TUA BÊNÇÃO, SENHOR, NOS ILUMINE,  TUA FACE, SENHOR, SOBRE NÓS BRILHE!
-
-   Bm          Em    F#        Bm   G         Bm         F#        Bm
-   TEU PODER ENCERRA PAZ E RETIDÃO, BÊNÇÃOS E FRUTOS POR TODO ESTE CHÃO (2X)
-
-                A         G         F#
-1. DEUS SE COMPADECE E DE NÓS SE COMPRAZ
-      Bm         A        G        F#
-   EM NÓS RESPLANDECE SEU ROSTO DE PAZ
-       Bm           A          G          F#
-   PRA QUE O POVO ENCONTRE, SENHOR, TEU CAMINHO
-        Bm       A          G       F#
-   E OS POVOS DESCUBRAM TEU TERNO CARINHO
-
-                A        G          F#
-2. QUE TODOS OS POVOS TE LOUVEM, SENHOR
-       Bm       A        G         F#
-   QUE TODOS OS POVOS TE CANTEM LOUVOR
-       Bm     A        G           F#
-   POR TUA JUSTIÇA SE ALEGRAM AS NAÇÕES
-       Bm    A         G            F#
-   COM ELA GOVERNAS DA PRAIA AOS SERTÕES
-
-                A        G          F#
-3. QUE TODOS OS POVOS TE LOUVEM, SENHOR
-       Bm       A        G         F#
-   QUE TODOS OS POVOS TE CANTEM LOUVOR
-     Bm              A         G         F#
-   O CHÃO SE ABRE EM FRUTOS, É DEUS QUE ABENÇOA
-     Bm         A         G          F#
-   E BROTEM DOS CANTOS DO MUNDO ESTA LOA
+(CIFRA PENDENTE)
 ```
-[YouTube](https://youtu.be/FMplPNOtb88?si=HJ08eyydFQAlGsCA)
+[YouTube](https://youtu.be/WJd5_-2Zq2Y)
 
 <div style="page-break-before:always"></div>
 
@@ -267,10 +224,9 @@ DAI-NOS A PA___AZ, DAI-NOS A PAZ,  DAI-NOS A VOSSA PAZ, DAI-NOS A PAZ
 <div style="page-break-before:always"></div>
 
 ## COMUNHÃO - VIMOS SUA ESTRELA NO ORIENTE
-<!-- A CONFIRMAR: música usada na Epifania de 2026 -->
 ```
    Em                A       Em
-R. VIMOS SUA ESTRELA   NO ORIENTE
+R: VIMOS SUA ESTRELA   NO ORIENTE
    A                  Em  A          Em
      E ASSIM VIMOS ADORAR   O REI DA GENTE
 
@@ -305,7 +261,7 @@ R. VIMOS SUA ESTRELA   NO ORIENTE
    MÃE DO MEU SALVADOR
 
      E  C#m  A        B          E  C#m
-R. MARI_A,   CHEIA DE GRAÇA E CONSO_LO
+R: MARI_A,   CHEIA DE GRAÇA E CONSO_LO
    A         B            E  C#m
    VENHA CAMINHAR COM TEU PO_VO
    A         B        E
