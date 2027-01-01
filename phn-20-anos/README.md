@@ -31,7 +31,7 @@ Acontecerá dia 13 de dezembro de 2025 na quadra do Lar da Criança Monsenhor No
 - [Meu Lugar É o Céu - Dunga](#o-meu-lugar-é-o-céu---dunga).
 
 ### MOMENTOS
-- [Momento Acústico](#momento-acustico)
+- [Momento Acústico](#momento-acústico)
 - [Momento Mariano](#momento-mariano)
 
 - [Pescador de Homens - Frei Gilson (TEMA)](#pescador-de-homens---frei-gilson).
@@ -1104,7 +1104,7 @@ VEM INCENDIAAAAR
 ```
 [Repertório](#repertório) | [Cifra Club](https://www.cifraclub.com.br/david-quinlan/ele-vem/) | [YouTube](https://www.youtube.com/results?search_query=David+Quinlan+Ele+Vem)
 
-## [Momento Acústico](#momento-acustico)
+## [Momento Acústico](#momento-acústico)
 
 Ideia em fazer uma linha do tempo contando a história do PHN.
 
