@@ -60,9 +60,20 @@ R: LEVANTA-TE, JERUSALÉM,
    KYRIE ELE_EI_SON, ELEI_SON, ELE_EI_SON
 ```
 
-## ASPERSÃO (SE HOUVER) - MERGULHADOS EM CRISTO
+## ASPERSÃO (SE HOUVER) - MERGULHADOS NA VIDA DE CRISTO
 ```
-(CIFRA PENDENTE)
+     Bm        G    A  Bm  F#7sus4/C#
+MERGULHADOS NA VIDA DE CRISTO,
+Bm  A  D        A         D
+E___XULTAMOS DE GRANDE ALEGRIA!
+        Em      A       D  Em7  D/F#
+OS SEUS FEITOS ECOAM NO MUNDO,
+    Em       F#m     Bsus4  Bm
+SUA PÁSCOA É NOSSA VALI_____A! (REPETIR)
+
+FINAL:
+    Em       F#m     Bsus4  B
+SUA PÁSCOA É NOSSA VALI_____A!
 ```
 [YouTube](https://youtu.be/X6OdkU3o79A)
 
