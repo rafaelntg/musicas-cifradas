@@ -120,47 +120,49 @@ NA GLÓRIA DE DEUS PAI AMÉM! (4X)
 
 ## SALMO 71(72)
 ```
-        C              Dm              G7            C
-R: AS NAÇÕES DE TODA A TERRA HÃO DE ADORAR-VOS, Ó SENHOR
+        D              G               A
+R: AS NAÇÕES DE TODA A TERRA HÃO DE ADORAR-VOS
+   Em        G            C     A
+   HÃO DE ADORAR-VOS, Ó SENHOR
 
-          C                          G
+          F#m                        Bm
 1. DAI AO REI VOSSOS PODERES, SENHOR DEUS
-            G7                        C
+            F#m                       Bm
    VOSSA JUSTIÇA AO DESCENDENTE DA REALEZA
-          C7                       F
+          G                        A
    COM JUSTIÇA ELE GOVERNE O VOSSO POVO
-           G        G7               C
+           G        Em               C       A
    COM EQUIDADE ELE JULGUE OS VOSSOS POBRES
 
-            C                    G
+            F#m                  Bm
 2. NOS SEUS DIAS, A JUSTIÇA FLORIRÁ
-            G7                        C
+            F#m                       Bm
    E GRANDE PAZ ATÉ QUE A LUA PERCA O BRILHO
-            C7                    F
+            G                     A
    DE MAR A MAR ESTENDERÁ O SEU DOMÍNIO
-             G             G7             C
+             G             Em             C      A
    E DESDE O RIO ATÉ OS CONFINS DE TODA A TERRA
 
-              C                         G
+              F#m                       Bm
 3. OS REIS DE TÁRSIS E DAS ILHAS HÃO DE VIR
-          G7                            C
+          F#m                           Bm
    E OFERECER-LHE SEUS PRESENTES E SEUS DONS
-        C                          G
+        F#m                        Bm
    E TAMBÉM OS REIS DE SEBA E DE SABÁ
-             G7                     C
+             F#m                    Bm
    HÃO DE TRAZER-LHE OFERENDAS E TRIBUTOS
-      C7                              F
+      G                              A
    OS REIS DE TODA A TERRA HÃO DE ADORÁ-LO
-     G          G7             C
+     G          Em             C      A
    E TODAS AS NAÇÕES HÃO DE SERVI-LO
 
-          C                    G
+          F#m                  Bm
 4. LIBERTARÁ O INDIGENTE QUE SUPLICA
-       G7                            C
+       F#m                           Bm
    E O POBRE AO QUAL NINGUÉM QUER AJUDAR
-        C7                         F
+        G                          A
    TERÁ PENA DO INDIGENTE E DO INFELIZ
-       G          G7          C
+       G          Em          C   A
    E A VIDA DOS HUMILDES SALVARÁ
 ```
 
