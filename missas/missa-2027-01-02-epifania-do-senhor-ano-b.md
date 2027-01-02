@@ -214,8 +214,8 @@ R: OH! VINDE ADOREMOS, OH! VINDE ADOREMOS
    F7    Bb   F    G               C
    TANTO AMOU-NOS! QUEM NÃO HÁ DE AMÁ-LO?
 
-       F         C       F           C
-5. A ESTRELA DO ORIENTE, CONDUZEM OS MAGOS
+       F         C       F         C
+5. A ESTRELA DO ORIENTE, CONDUZ OS MAGOS
        Dm      C        G        C
    E A ESTE MISTÉRIO, ENVOLVE EM LUZ
    F7     Bb  F   G           C
